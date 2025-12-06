@@ -65,4 +65,17 @@ The way to get the data in Power BI is the Get Data section here:
 
 <img width="1096" height="598" alt="image" src="https://github.com/user-attachments/assets/c28d426a-407c-493b-b841-09805152de08" />
 
-Time:3:59
+We will start over here in this section:
+
+<img width="1716" height="1080" alt="image" src="https://github.com/user-attachments/assets/6b5c42ae-8ae2-41f9-9117-b7db66136d08" />
+
+We will start with 'Get Data' button:
+
+<img width="1746" height="1080" alt="image" src="https://github.com/user-attachments/assets/446f4ab3-c333-42f7-8c0b-36395b3b4207" />
+
+Once you click there, it shows a few of the options down there:
+
+<img width="938" height="562" alt="image" src="https://github.com/user-attachments/assets/5e75b80a-28a7-4bd7-b49f-a044283cdc4e" />
+
+
+Time:4:13
