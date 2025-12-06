@@ -81,4 +81,12 @@ We can see that it can connects with lots of data sources:
 
 <img width="910" height="776" alt="image" src="https://github.com/user-attachments/assets/d5513cc5-d290-481a-986a-0c74366cdb1d" />
 
-Time:4:28
+If you find something which is not here which is pretty rare:
+
+<img width="442" height="400" alt="image" src="https://github.com/user-attachments/assets/1e9c140d-9aa9-429e-90fd-c488f9cdb8ee" />
+
+<img width="964" height="994" alt="image" src="https://github.com/user-attachments/assets/67139036-e7ae-4c48-a558-65871d9a11d7" />
+
+If you do not find a connector here you can use a generic connector like ODBC. You can connect to more than on connectors and then bring them into one single model.
+
+Time:4:57
