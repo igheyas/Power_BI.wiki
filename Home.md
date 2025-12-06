@@ -77,5 +77,8 @@ Once you click there, it shows a few of the options down there:
 
 <img width="938" height="562" alt="image" src="https://github.com/user-attachments/assets/5e75b80a-28a7-4bd7-b49f-a044283cdc4e" />
 
+We can see that it can connects with lots of data sources:
 
-Time:4:13
+<img width="910" height="776" alt="image" src="https://github.com/user-attachments/assets/d5513cc5-d290-481a-986a-0c74366cdb1d" />
+
+Time:4:28
