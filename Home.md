@@ -87,6 +87,23 @@ If you find something which is not here which is pretty rare:
 
 <img width="964" height="994" alt="image" src="https://github.com/user-attachments/assets/67139036-e7ae-4c48-a558-65871d9a11d7" />
 
-If you do not find a connector here you can use a generic connector like ODBC. You can connect to more than on connectors and then bring them into one single model.
+If you do not find a connector here you can use a generic connector like ODBC. You can connect to more than on connectors and then bring them into one single model. so you can connect something from sql server, something from excel, something from sharepoint.
 
-Time:4:57
+We will start with excel file:
+
+<img width="1464" height="1296" alt="image" src="https://github.com/user-attachments/assets/e4f00b3d-0841-4060-a455-bcff8449c3d1" />
+
+Then we will press 'connect':
+
+<img width="898" height="962" alt="image" src="https://github.com/user-attachments/assets/f68076de-8ed1-431d-a1c4-756a92cc7bbd" />
+
+Now based on the different connector you choose, you will be asked different questions. For example, if you choose sql server, it will ask you name of the server, credentials etc.
+
+<img width="1890" height="1140" alt="image" src="https://github.com/user-attachments/assets/89735340-9877-4014-adc2-5956fc59570d" />
+
+For excel what you need to do is to point to the specific file as part of your download:
+
+<img width="2262" height="1332" alt="image" src="https://github.com/user-attachments/assets/c45f5bd2-8861-4c25-a872-a4a5e35936e6" />
+
+Then go ahead and use that file.
+Time:5:39
