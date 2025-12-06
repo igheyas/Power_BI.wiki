@@ -28,4 +28,41 @@ When you hear about Power BI--I want you to consider two things Power BI Desktop
 
 <img width="1368" height="1072" alt="image" src="https://github.com/user-attachments/assets/7785579f-316a-4a1b-baaa-6ccca3963068" />
 
-We start with Power Bi Desktop. Time:2.41
+We start with Power Bi Desktop. If you can master it, you will be PowerBI pro. 
+PowerBI desktop is a authoring tool:
+
+<img width="1158" height="976" alt="image" src="https://github.com/user-attachments/assets/9833c538-cec2-4535-b20c-cd4b2c078c91" />
+
+You have three phases of designing a Power BI project:
+
+The most critical step is 'author' and you do that using the Power BI desktop:
+
+<img width="1728" height="966" alt="image" src="https://github.com/user-attachments/assets/134a8e73-7148-4ea5-9390-b828f9d4b4d8" />
+
+Let's look at: You make sure you have Power BI desktop is installed. To do that you just type Power BI in google and download it .
+
+If you need more help in downloading PowerBI, then use  the following youtube tutorial:
+
+<img width="1254" height="962" alt="image" src="https://github.com/user-attachments/assets/c78f9095-9333-4c2b-83f1-668681b6b1b2" />
+
+When you install Power BI and launch it for the first time, you will see such big white screen:
+
+<img width="1710" height="974" alt="image" src="https://github.com/user-attachments/assets/f0951122-da8b-4d55-b106-1c77d671d82e" />
+
+Think of Power BI as a machine or engine:
+
+<img width="1704" height="1006" alt="image" src="https://github.com/user-attachments/assets/2b7429d6-1a6e-4f1e-b10d-c9f5d9962e24" />
+
+And engine needs its fuel:
+
+<img width="1712" height="1018" alt="image" src="https://github.com/user-attachments/assets/8961f3fe-d008-4710-8973-559d5c71300b" />
+
+And data is the fuel in the Power BI---that is your business data is the fuel:
+
+<img width="1660" height="994" alt="image" src="https://github.com/user-attachments/assets/e4413929-aa52-48f0-bee7-5bda4ac408a0" />
+ Messier the data is the better.
+The way to get the data in Power BI is the Get Data section here:
+
+<img width="1096" height="598" alt="image" src="https://github.com/user-attachments/assets/c28d426a-407c-493b-b841-09805152de08" />
+
+Time:3:59
