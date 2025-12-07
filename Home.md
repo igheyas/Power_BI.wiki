@@ -105,5 +105,17 @@ For excel what you need to do is to point to the specific file as part of your d
 
 <img width="2262" height="1332" alt="image" src="https://github.com/user-attachments/assets/c45f5bd2-8861-4c25-a872-a4a5e35936e6" />
 
-Then go ahead and use that file.
-Time:5:39
+Then go ahead and use that file. When you choose a connector (sql or anything else), it tries to find out what is inside in the navigator:
+<img width="1218" height="938" alt="image" src="https://github.com/user-attachments/assets/274945eb-6ea2-4473-87dc-277b796a8460" />
+
+In excel it might look confusing because it first find sheets and then try yo find the table:
+
+<img width="2082" height="1140" alt="image" src="https://github.com/user-attachments/assets/fd2a3ee1-f7d5-4031-b8f4-2d09aa4b7b85" />
+ Table comes with the table name:
+
+<img width="1852" height="982" alt="image" src="https://github.com/user-attachments/assets/f3a8f3c5-64b0-40ac-b44f-76435d12313f" />
+ If I have choice I will always Table than sheet since table has nice boundary, sheets can be a little messy:
+
+<img width="1922" height="982" alt="image" src="https://github.com/user-attachments/assets/70067ed0-1fcc-4bf8-9a75-668971b00d32" />
+
+Time:6:35
