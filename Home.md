@@ -118,4 +118,17 @@ In excel it might look confusing because it first find sheets and then try yo fi
 
 <img width="1922" height="982" alt="image" src="https://github.com/user-attachments/assets/70067ed0-1fcc-4bf8-9a75-668971b00d32" />
 
-Time:6:35
+I can just select top tables up here:
+
+<img width="1624" height="946" alt="image" src="https://github.com/user-attachments/assets/c38766a4-f7df-41fd-9d8d-3d4e88b90caa" />
+ You can see as you click on something it shows the preview of that:
+
+<img width="1512" height="820" alt="image" src="https://github.com/user-attachments/assets/08be5262-ee02-4c4f-9a96-7eb4aa6d90e5" />
+
+Data sources have lots of tables --we can just quick glance at them.
+Now you see what it is doing right now is it is actually connecting with your data source whatever you supply. In this case it is excel but could be sequel (SQL) :
+
+<img width="1304" height="718" alt="image" src="https://github.com/user-attachments/assets/62806dfb-1929-4c82-98ec-1b54fd0b6cad" />
+
+and what it did is made a copy of that data source
+Time:7:07
