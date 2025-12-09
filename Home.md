@@ -125,10 +125,20 @@ I can just select top tables up here:
 
 <img width="1512" height="820" alt="image" src="https://github.com/user-attachments/assets/08be5262-ee02-4c4f-9a96-7eb4aa6d90e5" />
 
-Data sources have lots of tables --we can just quick glance at them.
+Data sources have lots of tables --we can just quick glance at them. We will select all of them and click to load
 Now you see what it is doing right now is it is actually connecting with your data source whatever you supply. In this case it is excel but could be sequel (SQL) :
 
 <img width="1304" height="718" alt="image" src="https://github.com/user-attachments/assets/62806dfb-1929-4c82-98ec-1b54fd0b6cad" />
 
-and what it did is made a copy of that data source
-Time:7:07
+and what it did is made a copy of that data source although nothing change in this screen. Now let's talk about this screen. You can see panel here--we will talk about that later. Earlier we did not expand it--it would be completely blank.
+
+<img width="1984" height="900" alt="image" src="https://github.com/user-attachments/assets/0f9a2f39-6544-4753-9a43-389f4b25934c" />
+
+But now you see already in the Fields  panel:
+<img width="1936" height="862" alt="image" src="https://github.com/user-attachments/assets/cc6b06dd-6f77-443b-9a7b-cd3a0b08d8e9" />
+and now you can see these tables are shown here:
+
+<img width="1710" height="622" alt="image" src="https://github.com/user-attachments/assets/7f619943-8d61-4798-baaf-e0e84c3ff94e" />
+
+
+Time:7:26
